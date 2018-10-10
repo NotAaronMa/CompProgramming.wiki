@@ -42,6 +42,15 @@ Then do these problems
 
 5. https://dmoj.ca/problem/ccc04j1
 
+these problems are pretty easy and test nothing but your ability to use input, output, arithmetic and if
+
+if you want harder problems you could try
+
+1. https://dmoj.ca/problem/quine
+
+2. https://dmoj.ca/problem/dmopc18c1p1
+
+these problems require thinking and knowledge of basic algorithms
 
 
 
