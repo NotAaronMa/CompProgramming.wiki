@@ -15,7 +15,8 @@ If you want to convert a string into an integer use `Integer.parseInt(String s);
 
 
 ***
-
+**if you are using c++**
+for input don't use cin and cout use c style input and output as in printf and scanf
 
 Then do these problems
 
