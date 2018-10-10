@@ -2,6 +2,7 @@ It's pretty easy to get into competitive programming just register an account on
 
 ***
 **If you are using Java**
+
 use the BufferedReader class for input, it can be found in the java.io package and is a few orders of magnitude faster than scanner
 
 Constructor: `BufferedReader in = new BufferedReader(new InputStreamReader(System.in));`
