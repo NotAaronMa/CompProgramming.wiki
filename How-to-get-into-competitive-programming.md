@@ -18,6 +18,11 @@ If you want to convert a string into an integer use `Integer.parseInt(String s);
 **if you are using c++**
 for input don't use cin and cout use c style input and output as in printf and scanf
 
+***
+**if you are using python**
+know the difference between the different compilers for python cpython is slower than pypy but pypy uses far more memory
+***
+
 Then do these problems
 
 1. https://dmoj.ca/problem/helloworld
