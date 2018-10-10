@@ -13,6 +13,10 @@ Read a line into a String array +in.readLine().split(" ");+
 
 If you want to convert a string into an integer use `Integer.parseInt(String s);`
 
+
+***
+
+
 Then do these problems
 
 1. https://dmoj.ca/problem/helloworld
