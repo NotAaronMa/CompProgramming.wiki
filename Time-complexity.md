@@ -1,6 +1,8 @@
-First some definitions:
+First, the definition
 
-Time complexity: a functions which states how quickly the time required for a program to execute grows for instance: 
+Time complexity: a functions which states how quickly the time required for a program to execute grows 
+***
+**for instance:** 
 
 Program a runs in o(n^2)
 
@@ -23,6 +25,6 @@ b will run in 1 000 000 = 1,000,000 operations
 A modern computer can do about 10^9 operations per seconds therefore b will run in less than a second however a will run in 1000 seconds or about 16 minutes
 
 The point is that **the operations required for program b to finish grows far faster than program a as the case size grows**
-
+***
 
 
