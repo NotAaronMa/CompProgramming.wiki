@@ -26,5 +26,8 @@ A modern computer can do about 10^9 operations per seconds therefore b will run 
 
 The point is that **the operations required for program b to finish grows far faster than program a as the case size grows**
 ***
+this concept is integral to competitive programming because time complexity is very often the difference between a passing and failing solution
+
+
 
 
