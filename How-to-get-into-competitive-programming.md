@@ -17,6 +17,14 @@ Then do these problems
 
 1. https://dmoj.ca/problem/helloworld
 
+2. https://dmoj.ca/problem/aplusb
+
+3. https://dmoj.ca/problem/ccc13j1
+
+4. https://dmoj.ca/problem/ccc07j1
+
+5. https://dmoj.ca/problem/ccc04j1
+
 
 
 
