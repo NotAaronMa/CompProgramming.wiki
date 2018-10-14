@@ -21,8 +21,7 @@ for input don't use cin and cout use c style input and output as in printf and s
 
 ***
 **if you are using python**
-
-know the difference between the different compilers for python cpython is slower than pypy but pypy uses far more memory
+don't it's slow
 ***
 **if you are using c**
 
