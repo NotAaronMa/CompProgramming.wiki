@@ -21,6 +21,7 @@ for input don't use cin and cout use c style input and output as in printf and s
 
 ***
 **if you are using python**
+
 don't it's slow
 ***
 **if you are using c**
